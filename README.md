@@ -18,7 +18,8 @@ Users should be able to:
 ### Links
 
 - Solution URL: https://github.com/hasnaa3/Blog-preview-card.git
-- Live Site URL: https://hasnaa3.github.io/blog-preview-card/
+- Live Site URL:  https://hasnaa3.github.io/Blog-preview-card/
+
 
 ## My process
 
